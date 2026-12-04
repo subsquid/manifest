@@ -56,6 +56,7 @@ export type NetworkName =
   | 'mantle-sepolia'
   | 'mantle'
   | 'metis'
+  | 'monad'
   | 'moonbase-alpha'
   | 'moonbase'
   | 'moonbeam'
@@ -66,6 +67,7 @@ export type NetworkName =
   | 'optimism'
   | 'pendulum'
   | 'phala'
+  | 'plasma'
   | 'polkadex'
   | 'polkadot'
   | 'polygon-amoy-testnet'
@@ -139,6 +141,7 @@ export type RpcEndpointName =
   | 'mantle-sepolia.http'
   | 'mantle.http'
   | 'metis.http'
+  | 'monad.http'
   | 'moonbase-alpha.http'
   | 'moonbase.http'
   | 'moonbeam.http'
@@ -151,6 +154,7 @@ export type RpcEndpointName =
   | 'optimism.http'
   | 'pendulum.http'
   | 'phala.http'
+  | 'plasma.http'
   | 'polkadex.http'
   | 'polkadot.http'
   | 'polygon-amoy-testnet.http'
@@ -272,6 +276,7 @@ export const NETWORKS: {
   { network: 'mantle-sepolia', endpoints: [{ name: 'mantle-sepolia.http', type: 'evm' }] },
   { network: 'mantle', endpoints: [{ name: 'mantle.http', type: 'evm' }] },
   { network: 'metis', endpoints: [{ name: 'metis.http', type: 'evm' }] },
+  { network: 'monad', endpoints: [{ name: 'monad.http', type: 'evm' }] },
   { network: 'moonbase-alpha', endpoints: [{ name: 'moonbase-alpha.http', type: 'evm' }] },
   { network: 'moonbase', endpoints: [{ name: 'moonbase.http', type: 'substrate' }] },
   {
@@ -294,6 +299,7 @@ export const NETWORKS: {
   { network: 'optimism', endpoints: [{ name: 'optimism.http', type: 'evm' }] },
   { network: 'pendulum', endpoints: [{ name: 'pendulum.http', type: 'substrate' }] },
   { network: 'phala', endpoints: [{ name: 'phala.http', type: 'substrate' }] },
+  { network: 'plasma', endpoints: [{ name: 'plasma.http', type: 'evm' }] },
   { network: 'polkadex', endpoints: [{ name: 'polkadex.http', type: 'substrate' }] },
   { network: 'polkadot', endpoints: [{ name: 'polkadot.http', type: 'substrate' }] },
   {
@@ -386,6 +392,7 @@ export const RPC_ENDPOINT_NAMES: RpcEndpointName[] = [
   'mantle-sepolia.http',
   'mantle.http',
   'metis.http',
+  'monad.http',
   'moonbase-alpha.http',
   'moonbase.http',
   'moonbeam.http',
@@ -398,6 +405,7 @@ export const RPC_ENDPOINT_NAMES: RpcEndpointName[] = [
   'optimism.http',
   'pendulum.http',
   'phala.http',
+  'plasma.http',
   'polkadex.http',
   'polkadot.http',
   'polygon-amoy-testnet.http',

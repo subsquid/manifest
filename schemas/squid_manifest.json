@@ -205,7 +205,6 @@
                             "properties": {
                                 "version": {
                                     "type": "string",
-                                    "default": "18",
                                     "enum": [
                                         "14",
                                         "15",
@@ -390,6 +389,7 @@
                                     "mantle-sepolia.http",
                                     "mantle.http",
                                     "metis.http",
+                                    "monad.http",
                                     "moonbase-alpha.http",
                                     "moonbase.http",
                                     "moonbeam.http",
@@ -402,6 +402,7 @@
                                     "optimism.http",
                                     "pendulum.http",
                                     "phala.http",
+                                    "plasma.http",
                                     "polkadex.http",
                                     "polkadot.http",
                                     "polygon-amoy-testnet.http",
